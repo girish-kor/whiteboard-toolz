@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: your-registry/whiteboard-frontend:latest
+          image: grishkor/whiteboard-frontend:latest
           ports:
             - containerPort: 80
           resources:

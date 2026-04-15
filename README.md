@@ -23,7 +23,7 @@ bash scripts/dev.sh
 ## Production Deploy
 
 ```bash
-export REGISTRY=your-registry TAG=v1.0.0
+export REGISTRY=grishkor TAG=v1.0.0
 bash scripts/deploy.sh
 ```
 
@@ -33,7 +33,7 @@ bash scripts/deploy.sh
 - Replace `CHANGE_ME` secrets before any deployment
 - Use SendGrid/Postmark/SES — not raw Gmail SMTP
 - Replace `yourdomain.com` in `k8s/ingress.yaml`
-- Replace `your-registry` in `k8s/backend.yaml`, `k8s/frontend.yaml`, `scripts/build.sh`
+- Replace `grishkor` in `k8s/backend.yaml`, `k8s/frontend.yaml`, `scripts/build.sh`
 
 ## Architecture
 

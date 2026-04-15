@@ -18,7 +18,7 @@ spec:
         runAsUser: 1000
       containers:
         - name: backend
-          image: your-registry/whiteboard-backend:latest
+          image: grishkor/whiteboard-backend:latest
           ports:
             - containerPort: 5000
           envFrom:
